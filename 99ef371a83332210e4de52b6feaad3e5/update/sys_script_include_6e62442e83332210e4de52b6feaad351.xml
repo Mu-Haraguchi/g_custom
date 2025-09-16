@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>global.return_mail_adrress</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <name>return_mail_adrress</name>
+        <script><![CDATA[var return_mail_adrress = Class.create();
+return_mail_adrress.prototype = {
+    initialize: function() {
+    },
+
+	return_address: function() {
+		var currentUser = gs.getUser(); 
+		var address = currentUser.getEmail();
+		return address;
+    },
+
+    type: 'return_mail_adrress'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-08 01:24:55</sys_created_on>
+        <sys_id>6e62442e83332210e4de52b6feaad351</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>return_mail_adrress</sys_name>
+        <sys_package display_value="g_custom" source="99ef371a83332210e4de52b6feaad3e5">99ef371a83332210e4de52b6feaad3e5</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="g_custom">99ef371a83332210e4de52b6feaad3e5</sys_scope>
+        <sys_update_name>sys_script_include_6e62442e83332210e4de52b6feaad351</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-16 00:33:47</sys_updated_on>
+    </sys_script_include>
+</record_update>
